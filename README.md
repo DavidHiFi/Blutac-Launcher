@@ -43,7 +43,7 @@
 
 1. Download the **Setup** exe from the latest release and run it. It installs for your user only and needs no admin rights.
 2. Run the app. The first-run wizard asks for your name, a theme, your Plutonium folder and your game folders.
-3. Open the **Workshop**, pick **Black Ops II** and press **Install** on Quality of Life.
+3. Open **Game Configuration**, pick **Black Ops II** and press **Install** on Quality of Life.
 4. Open **Black Ops II**, pick **LAN** or **Online**, and press **Start**.
 
 Prefer no installer? Unzip the **portable** zip anywhere you can write to and run the exe inside it. The `.update.bin` file on the release page is for the app's own updater, so do not run it.
