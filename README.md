@@ -1,86 +1,57 @@
 <div align="center">
 
-<img src="docs/images/preview.png" alt="Blutac Launcher's Workshop page in the Catppuccin Macchiato theme, with filters for games, mods and GSC scripts" width="100%">
-
 # Blutac Launcher
 
-**Install, update and launch Call of Duty mods and GSC scripts on [Plutonium](https://plutonium.pw).**
+**Install, update and launch Call of Duty mods and GSC scripts on Plutonium.**
 
-One window for the [Quality of Life series](https://github.com/DavidHiFi/Plutonium-QoL-Series), community mods, standalone scripts, LAN and online play, ReShade and a LAN server.
+<h6>
+  <a href="#install">Install</a>
+  ·
+  <a href="#features">Features</a>
+  ·
+  <a href="https://discord.gg/PETWgTfS9x">Discord</a>
+  ·
+  <a href="https://github.com/DavidHiFi/Blutac-Launcher/releases">Releases</a>
+</h6>
 
-<a href="https://github.com/DavidHiFi/Blutac-Launcher/releases/latest">
-<img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20LATEST%20RELEASE-2EA043?style=for-the-badge&labelColor=161B22" alt="Download the latest release" height="42">
-</a>
-<a href="https://discord.gg/PETWgTfS9x">
-<img src="https://img.shields.io/badge/JOIN%20THE%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=161B22" alt="Join the Discord server" height="42">
-</a>
+<img src="https://raw.githubusercontent.com/DavidHiFi/.github/main/assets/mocha-bar.svg" width="100%" height="6" alt="">
 
 <br><br>
 
-<img src="https://img.shields.io/github/v/release/DavidHiFi/Blutac-Launcher?style=flat-square&label=version&color=8957E5&labelColor=161B22" alt="Latest version">
-<img src="https://img.shields.io/github/downloads/DavidHiFi/Blutac-Launcher/total?style=flat-square&label=downloads&color=1F6FEB&labelColor=161B22" alt="Total downloads">
-<img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-DB6D28?style=flat-square&labelColor=161B22" alt="Platforms: Windows 10 and 11">
-<a href="https://github.com/DavidHiFi/Blutac-Launcher/releases/latest"><img src="https://img.shields.io/badge/scanned-VirusTotal%20%2B%20SHA--256-394EFF?style=flat-square&logo=virustotal&logoColor=white&labelColor=161B22" alt="Every release file is scanned on VirusTotal and listed with its SHA-256 checksum"></a>
+<a href="https://github.com/DavidHiFi/Blutac-Launcher/stargazers"><img src="https://img.shields.io/github/stars/DavidHiFi/Blutac-Launcher?style=for-the-badge&label=stars&colorA=313244&colorB=b4befe&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48cGF0aCBkPSJNMjM1LjI0LDg0LjM4bC0yOC4wNiwyMy42OCw4LjU2LDM1LjM5YTEzLjM0LDEzLjM0LDAsMCwxLTUuMDksMTMuOTEsMTMuNTQwLDEzLjU0MCwwLDAsMS0xNSwuNjlMMTY0LDEzOWwtMzEuNjUsMTkuMDZhMTMuNTEsMTMuNTEsMCwwLDEtMTUtLjY5LDEzLjMyLDEzLjMyMCwwLDAsMS01LjEtMTMuOTFsOC41Ni0zNS4zOUw5Mi43Niw4NC4zOGExMy4zOSwxMy4zOSwwLDAsMSw3LjY2LTIzLjU4bDM2Ljk0LTIuOTIwLDE0LjIxLTMzLjY2YTEzLjUxLDEzLjUxLDAsMCwxLDI0Ljg2LDBsMTQuMjEsMzMuNjYsMzYuOTQsMi45MmExMy4zOSwxMy4zOSwwLDAsMSw3LjY2LDIzLjU4Wk04OC4xMSwxMTEuODlhOCw4LDAsMCwwLTExLjMyLDBMMTguMzQsMTcwLjM0YTgsOCwwLDAsMCwxMS4zMiwxMS4zMmw1OC40NS01OC40NUE4LDgsMCwwLDAsODguMTEsMTExLjg5Wm0tLjUsNjEuMTlMMzQuMzQsMjI2LjM0YTgsOCwwLDAsMCwxMS4zMiwxMS4zMmw1My4yNi01My4yN2E4LDgsMCwwLDAtMTEuMzEtMTEuMzFabTczLTEtNTQuMjksNTQuMjhhOCw4LDAsMCwwLDExLjMyLDExLjMyMGw1NC4yOC01NC4yOGE4LDgsMCwwLDAtMTEuMzEtMTEuMzJaIiBzdHlsZT0iZmlsbDojQ0RENkY0OyIvPjwvc3ZnPg==" alt="GitHub stars"></a>
+<a href="https://github.com/DavidHiFi/Blutac-Launcher/releases/latest"><img src="https://img.shields.io/github/v/release/DavidHiFi/Blutac-Launcher?style=for-the-badge&label=release&colorA=313244&colorB=a6e3a1&logo=github&logoColor=cdd6f4" alt="Latest release"></a>
+<a href="https://github.com/DavidHiFi/Blutac-Launcher/releases"><img src="https://img.shields.io/github/downloads/DavidHiFi/Blutac-Launcher/total?style=for-the-badge&label=downloads&colorA=313244&colorB=89b4fa&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48cGF0aCBkPSJNMjI0LDE0NHY2NGE4LDgsMCwwLDEtOCw4SDQwYTgsOCwwLDAsMS04LThWMTQ0YTgsOCwwLDAsMSwxNiwwdjU2SDIwOFYxNDRhOCw4LDAsMCwxLDE2LDBabS0xMDEuNjYsNS42NmE4LDgsMCwwLDAsMTEuMzIsMGw0MC00MGE4LDgsMCwwLDAtMTEuMzItMTEuMzJMMTM2LDEyNC42OVYzMmE4LDgsMCwwLDAtMTYsMHY5Mi42OUw5My42Niw5OC4zNGE4LDgsMCwwLDAtMTEuMzIsMTEuMzJaIiBzdHlsZT0iZmlsbDojQ0RENkY0OyIvPjwvc3ZnPg==" alt="Total downloads"></a>
+<br>
+<a href="https://discord.gg/PETWgTfS9x"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FPETWgTfS9x%3Fwith_counts%3Dtrue&query=%24.approximate_presence_count&suffix=%20online&label=chat&style=for-the-badge&colorA=313244&color=cba6f7&logo=discord&logoColor=cdd6f4" alt="People online in the Discord server"></a>
+<img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-fab387?style=for-the-badge&colorA=313244&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0NERDZGNCIgZD0iTTMgM2g4LjV2OC41SDN6TTEyLjUgM0gyMXY4LjVoLTguNXpNMyAxMi41aDguNVYyMUgzek0xMi41IDEyLjVIMjFWMjFoLTguNXoiLz48L3N2Zz4=" alt="Platform: Windows 10 and 11">
+<a href="https://github.com/DavidHiFi/Blutac-Launcher/releases/latest"><img src="https://img.shields.io/badge/scanned-VirusTotal-94e2d5?style=for-the-badge&colorA=313244&logo=virustotal&logoColor=cdd6f4" alt="Every release file is scanned on VirusTotal and listed with its SHA-256 checksum"></a>
+
+<br><br>
+
+<p>One window to install, update and launch Call of Duty mods and GSC scripts on Plutonium. It covers the Quality of Life series, community mods, backups, LAN and online play, ReShade and a LAN server.</p>
+
+<a href="https://github.com/DavidHiFi/Blutac-Launcher/releases/latest"><img src="https://img.shields.io/badge/download-latest%20release-a6e3a1?style=for-the-badge&colorA=313244&logo=github&logoColor=cdd6f4" alt="Download the latest release" height="40"></a>
+<a href="https://discord.gg/PETWgTfS9x"><img src="https://img.shields.io/badge/join%20the%20discord-Davey%20Jones'%20Locker-b4befe?style=for-the-badge&colorA=313244&logo=discord&logoColor=cdd6f4" alt="Join the Discord server" height="40"></a>
+
+<br><br>
+
+<img src="docs/images/preview.png" alt="Blutac Launcher's Workshop page in the Catppuccin Macchiato theme, with filters for games, mods and GSC scripts" width="100%">
 
 </div>
 
----
+## Install
 
-## Installation
-
-1. Download the **Setup** `.exe` from the [latest release](https://github.com/DavidHiFi/Blutac-Launcher/releases/latest) and run it. It installs for your user only, needs no admin rights, and adds Start menu and desktop shortcuts.
+1. Download the **Setup** exe from the latest release and run it. It installs for your user only and needs no admin rights.
 2. Run the app. The first-run wizard asks for your name, a theme, your Plutonium folder and your game folders.
 3. Open the **Workshop**, pick **Black Ops II** and press **Install** on Quality of Life.
 4. Open **Black Ops II**, pick **LAN** or **Online**, and press **Start**.
 
-Prefer no installer? Unzip the **portable** `.zip` anywhere you can write to and run the exe inside it. The `.update.bin` file on the release page is for the app's own updater. Do not run it.
+Prefer no installer? Unzip the **portable** zip anywhere you can write to and run the exe inside it. The `.update.bin` file on the release page is for the app's own updater, so do not run it.
 
-## Features
+<details>
+<summary><b>Supported games</b></summary>
 
-### Workshop
-
-- **Browse by game:** pick a game at the top, or All games, and its mods, maps, scripts and packs sit in rows. Each row has a See all button.
-- **Search and sort:** search by name or author, show one kind of item, and sort by recommended, name or installed first.
-- **Quality of Life mods:** install or update each game's Quality of Life mod.
-- **Texture and sound packs** for Black Ops II, Black Ops and World at War. Texture packs go in the game's `images` folder and sound packs in its `zone` folder, so they load with every mod. Black Ops II has HD textures, custom sounds and PlayStation 5, Switch or Xbox button prompts.
-- **Plutonium add-ons:** ReShade for every Plutonium game, and DLSS 5 for Black Ops II LAN games.
-- **One-click scripts:** Install drops a script into the folder Plutonium loads it from.
-- **Your own scripts:** Add a script copies a `.gsc` from your PC into the right folder for the game and mode you pick.
-- **Share a script:** opens a short form on GitHub. Accepted scripts appear in everyone's Workshop.
-- **Starter scripts:** a health readout for World at War, Black Ops and Black Ops II in Zombies and Multiplayer, and a zombies-left counter for each Zombies mode.
-
-### Mods
-
-- **Everything you installed, per game:** Mods, Scripts, Texture packs, Sound packs and Plutonium, each with its own list. Remove anything from here, the Quality of Life mod included.
-- **Drop to install:** drop a `.zip`, `.rar`, `.7z`, `.exe`, `.cll` or `.gsc` file, or paste a GitHub link.
-- **Safe uninstall:** every mod install saves a checkpoint, so removing it restores what it replaced. Removing a pack offers to put your own files back.
-
-### Backups
-
-- **Your files, per game:** textures, sounds, button prompts, scripts, settings and your ReShade setup. Filter by game, then back up or put back one kind or everything at once.
-- **Before every install:** with the box ticked, an install first copies the files it would replace. Each kind keeps its oldest copy until you replace it.
-
-### Playing
-
-- **Play page:** one page per game with its art, a LAN or Online choice and a Start button.
-- **LAN:** starts the game with the selected mod already loaded.
-- **Online:** signs in with your Plutonium account and starts the game without opening Plutonium's launcher.
-- **ReShade:** colour grading for every Plutonium game, kept in place while you play. Install it from the Workshop.
-- **DLSS 5:** an optional switch for Black Ops II LAN games. Install it from the Workshop.
-- **Black Ops III client:** pick the LAN Launcher client or the BOIII Community client, with your own launch options for each.
-- **T7 Patch:** install, update or remove the Black Ops III security patch, and set its player name, network password and friends-only switch. It can also install the Mod Check Bypass plugin from its zip.
-- **LAN server:** start and stop a dedicated server with generated configs.
-
-### The app
-
-- **Fifteen themes:** Nocturne, Classic Things, OLED, the four Catppuccin flavours and six T3 palettes.
-- **Accent colour:** pick a swatch, type any `#rrggbb`, or follow your Windows accent.
-- **Window material:** Solid, Mica, Mica Alt, Acrylic, Blur or Frosted glass, with a tint slider. The title bar uses the same material.
-- **Title bar:** the standard Windows title bar, or Blutac's own.
-- **Four languages:** English, Spanish, Brazilian Portuguese and Russian.
-- **Self-updating:** checks this repo's releases when it starts.
-
-### Supported games
+<br>
 
 | Code | Game | Client |
 |---|---|---|
@@ -91,22 +62,29 @@ Prefer no installer? Unzip the **portable** `.zip` anywhere you can write to and
 | T7 | Black Ops III | T7-CLL or BOIII Community |
 | S1 | Advanced Warfare | S1-CLL |
 
-## Notes
+Settings live in `QualityOfLife.ini` next to the exe. If your Plutonium folder is not `%LOCALAPPDATA%\Plutonium`, point the app at it from **Settings**.
+
+</details>
+
+## Features
+
+- The Workshop: browse mods, maps, scripts and packs for each game, with search and sort.
+- Install or update each game's Quality of Life mod, plus texture and sound packs.
+- Drop in a zip, rar, 7z, exe, cll or gsc, or paste a GitHub link.
+- Every install saves a checkpoint, so uninstalling puts your files back.
+- Back up textures, sounds, scripts, settings and ReShade, per game or all at once.
+- A Play page per game with LAN or Online, and a LAN server.
+- Fifteen themes, an accent colour, and Mica, Acrylic, Blur or frosted glass.
+- Self-updating, four languages, and a T7 Patch page for Black Ops III.
 
 > [!NOTE]
-> **The Workshop, the Mods lists, the Backups page, T7 Patch, accent colour, window materials and title bar switch are new in the next release.** Version 2.3.0 has the older Home and Game Configuration pages. Build from source to try them now.
+> The Workshop, the Mods lists, the Backups page, T7 Patch and the look settings are new in the next release. Version 2.3.0 has the older Home and Game Configuration pages, so build from source to try them now.
 
 > [!IMPORTANT]
-> **Plutonium deletes ReShade every time it starts.** Install ReShade once from the Workshop and tick it on the Play page. A quiet watcher puts the files back as the game opens, then saves your in-game preset edits.
-
-> [!NOTE]
-> **Mods load on LAN only.** Online games start without a mod. Pick one from the game's own Mods menu once you are in.
+> Plutonium deletes ReShade every time it starts. Install ReShade once from the Workshop and tick it on the Play page: a quiet watcher puts the files back as the game opens and keeps your preset edits.
 
 > [!WARNING]
-> **Scripts run inside your game.** Only install scripts from people you trust. The starter scripts for World at War and Black Ops have not been played in game yet.
-
-> [!NOTE]
-> **Settings live in `QualityOfLife.ini` next to the exe.** If your Plutonium folder is not `%LOCALAPPDATA%\Plutonium`, point the app at it from **Settings**.
+> Scripts run inside your game, so only install scripts from people you trust. Mods load on LAN only: online games start without one, and you pick it in the game's own Mods menu.
 
 <details>
 <summary><b>Where scripts go</b></summary>
@@ -126,11 +104,21 @@ Blutac installs each script into the folder Plutonium loads loose scripts from, 
 </details>
 
 <details>
-<summary><b>Building from source</b></summary>
+<summary><b>The two feeds</b></summary>
 
 <br>
 
-You need Qt 6 (Widgets, Network, Concurrent, Svg) with its MinGW kit, CMake and Ninja. The paths to all three sit at the top of `scripts\build.ps1`. Edit them if yours live elsewhere.
+- `qol_home.json` is the Workshop catalog. Edit it and commit, and the app picks it up on its next start. A copy is built into the exe as a fallback. Scripts go in its own `scripts` list, each with a `file` path under `workshop\scripts\`.
+- `qol_update.json` is the update feed. Regenerate it after each release with `python scripts\gen_update.py -o qol_update.json`, then check it with `python scripts\gen_update.py --verify qol_update.json`. Never edit it by hand.
+
+</details>
+
+<details>
+<summary><b>Build from source</b></summary>
+
+<br>
+
+You need Qt 6 (Widgets, Network, Concurrent, Svg) with its MinGW kit, CMake and Ninja. The paths to all three sit at the top of `scripts\build.ps1`; edit them if yours live elsewhere.
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\build.ps1 -Clean
@@ -138,31 +126,17 @@ dist\BlutacLauncher.exe -installcheck
 dist\BlutacLauncher.exe -selftest -plutoniumdir <throwaway folder>
 ```
 
-`build.ps1` writes `dist\` with the exe and the Qt runtime beside it. `scripts\build-setup.ps1 -NsisDir <NSIS folder>` checks every imported DLL, builds Setup with NSIS, unpacks the finished Setup into a throwaway folder and checks it again. `scripts\README.txt` covers the static single-exe route.
+`build.ps1` writes `dist\` with the exe and the Qt runtime beside it. `scripts\build-setup.ps1 -NsisDir <NSIS folder>` checks every imported DLL, builds Setup with NSIS, unpacks it into a throwaway folder and checks it again. `scripts\README.txt` covers the static single-exe route.
 
-The version lives in `src/Version.h`. [AGENTS.md](AGENTS.md) explains the parts that are easy to break.
-
-</details>
-
-<details>
-<summary><b>The two feeds</b></summary>
-
-<br>
-
-- `qol_home.json` is the Workshop catalog. Edit it and commit, and the app picks it up on its next start. A copy is built into the exe as a fallback. Scripts go in its own `scripts` list, which 2.3.0 and older ignore, each with a `file` path under `workshop\scripts\`.
-- `qol_update.json` is the update feed. Regenerate it after each release with `python scripts\gen_update.py -o qol_update.json`, then check it with `python scripts\gen_update.py --verify qol_update.json`. Never edit it by hand.
+The version lives in `src/Version.h`, and [AGENTS.md](AGENTS.md) explains the parts that are easy to break.
 
 </details>
-
----
 
 ## Contributing
 
 Bug reports with the game and mod involved, catalog fixes, new scripts and pull requests all help.
 
-<a href="CONTRIBUTING.md">
-<img src="https://img.shields.io/badge/%F0%9F%A4%9D%20HOW%20TO%20CONTRIBUTE-8957E5?style=for-the-badge&labelColor=161B22" alt="How to contribute" height="36">
-</a>
+<a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/how%20to%20contribute-f5c2e7?style=for-the-badge&colorA=313244&logo=github&logoColor=cdd6f4" alt="How to contribute" height="32"></a>
 
 ## Star history
 
@@ -210,15 +184,16 @@ Built on [Qt 6](https://www.qt.io), with [CMake](https://cmake.org), [Ninja](htt
 
 ## Disclaimers
 
-Cod Lan Launcher, the app this is forked from, was written by MestreTM. Most of the code this fork adds was developed with AI coding agents, including Claude Code and Codex. No single AI agent made the project.
+Cod Lan Launcher, the app this is forked from, was written by MestreTM. Most of the code this fork adds was written with AI coding agents (Claude Code, Codex and Halo Sparks), with me steering and testing.
 
-Online play uses your Plutonium account. The app keeps your sign-in in Plutonium's own `config.json`, encrypted for your Windows user, exactly where the official launcher keeps it, and sends it only to Plutonium. Setup is not code-signed, so Windows SmartScreen may warn the first time you run it.
-
-The app was called Quality of Life Mod Manager up to version 2.2. Installed copies keep updating from this repo under its new name.
-
-The app is LGPL-3.0, the license it inherited from Cod Lan Launcher. See [LICENSE](LICENSE).
+Online play uses your Plutonium account: the app keeps your sign-in in Plutonium's own `config.json`, encrypted for your Windows user, and sends it only to Plutonium. Setup is not code-signed, so SmartScreen may warn the first time. The app is LGPL-3.0, the license it inherited from Cod Lan Launcher.
 
 <div align="center">
+
 <br>
-<sub>Not affiliated with Activision, Treyarch or Plutonium. Requires your own copies of the games and <a href="https://plutonium.pw">Plutonium</a>.</sub>
+
+<img src="https://raw.githubusercontent.com/DavidHiFi/.github/main/assets/mocha-bar.svg" width="100%" height="6" alt="">
+
+<sub>Made by <a href="https://github.com/DavidHiFi">DavidHiFi</a> · <a href="LICENSE">LGPL-3.0</a> · Not affiliated with Activision, Treyarch or Plutonium. Needs your own copies of the games and <a href="https://plutonium.pw">Plutonium</a>.</sub>
+
 </div>
